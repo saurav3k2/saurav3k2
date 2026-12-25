@@ -24,10 +24,27 @@
 <a href="https://github.com/saurav3k2/yt-comment-sentiment-analysis"><img src="assets/project-1.svg" width="32%" alt="YouTube Sentiment Analysis" /></a>
 <a href="https://github.com/saurav3k2/Swiggy-Delivery-Time-Prediction"><img src="assets/project-2.svg" width="32%" alt="Swiggy Delivery Prediction" /></a>
 <a href="https://github.com/saurav3k2/spotify-hybrid-recommender-system"><img src="assets/project-3.svg" width="32%" alt="Spotify Hybrid Recommender" /></a>
+<br/>
 <a href="https://github.com/saurav3k2/Chatbot-using-langgraph"><img src="assets/project-4.svg" width="32%" alt="LangGraph Chatbot" /></a>
 <a href="https://github.com/saurav3k2/networksecurity"><img src="assets/project-5.svg" width="32%" alt="Network Security" /></a>
 <a href="https://github.com/saurav3k2/Insurance-premium-prediction-fastapi"><img src="assets/project-6.svg" width="32%" alt="Insurance Premium Prediction" /></a>
 </div>
+
+<img src="assets/h-7.svg" width="100%" alt="GitHub activity" />
+
+<img src="assets/generated/stats.svg" width="100%" alt="Public GitHub repository statistics" />
+
+<br/>
+
+<img src="assets/generated/contrib.svg" width="100%" alt="Contribution heatmap" />
+
+<br/>
+
+<img src="assets/generated/snake.svg" width="100%" alt="Animated contribution snake" />
+
+<br/>
+
+<img src="assets/generated/langs.svg" width="100%" alt="Most used languages by public repository code bytes" />
 
 <img src="assets/h-5.svg" width="100%" alt="Engineering toolbox" />
 
@@ -36,12 +53,6 @@
 <img src="assets/h-6.svg" width="100%" alt="Education" />
 
 <img src="assets/education.svg" width="100%" alt="IIT Patna, B.S. Computer Science and Data Analytics, expected 2027." />
-
-<img src="assets/h-7.svg" width="100%" alt="GitHub activity" />
-
-<img src="assets/generated/stats.svg" width="100%" alt="Public GitHub repository statistics" />
-
-[View contribution history](https://github.com/saurav3k2)
 
 <img src="assets/h-8.svg" width="100%" alt="Connect" />
 
