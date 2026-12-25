@@ -13,7 +13,7 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: saurav3k2
-          outputs: assets/generated/snake.svg?color_snake=%2338bdf8&color_dots=%230b1628,%231e3a5f,%230e7490,%2306b6d4,%2367e8f9
+          outputs: assets/generated/snake.svg?color_snake=%23e7a9c8&color_dots=%23171d2e,%233b455d,%23526b78,%23659e95,%2386d3c1
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
