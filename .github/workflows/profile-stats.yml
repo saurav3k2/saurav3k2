@@ -13,10 +13,12 @@ jobs:
       - name: Generate statistics
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python scripts/profile_stats.py
+        run: |
+          python scripts/profile_stats.py
+          python scripts/profile_activity.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/generated/stats.svg
-          git diff --cached --quiet || (git commit -m "Refresh profile statistics" && git push)
+          git add assets/generated/stats.svg assets/generated/langs.svg assets/generated/contrib.svg
+          git diff --cached --quiet || (git commit -m "Refresh profile statistics" && git pull --rebase && git push)
