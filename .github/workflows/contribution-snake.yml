@@ -1,0 +1,23 @@
+name: Generate contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 2 * * *'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: saurav3k2
+          outputs: assets/generated/snake.svg?color_snake=%2338bdf8&color_dots=%230b1628,%231e3a5f,%230e7490,%2306b6d4,%2367e8f9
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/snake.svg
+          git diff --cached --quiet || (git commit -m "Refresh contribution snake" && git pull --rebase && git push)
