@@ -4,44 +4,38 @@
 <a href="https://github.com/saurav3k2"><img src="assets/btn-github.svg" height="48" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/saurav-kumar-492bb425b/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
 </div>
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
 <img src="assets/h-1.svg" width="100%" alt="About" />
 
-I am a B.S. Computer Science and Data Analytics student at IIT Patna, building end-to-end machine learning systems and intelligent applications. My interests include data science, NLP, generative AI and reproducible ML deployment.
+<img src="assets/about.svg" width="100%" alt="IIT Patna student building end-to-end machine learning systems and intelligent applications." />
 
 <img src="assets/h-2.svg" width="100%" alt="Engineering principles" />
 
-- **Data first:** validate inputs and evaluate models with appropriate metrics.
-- **Reproducibility:** version data, code and experiments.
-- **Production mindset:** build APIs, test pipelines and containerize services.
+<img src="assets/principles.svg" width="100%" alt="Data first, reproducibility, production mindset." />
 
 <img src="assets/h-3.svg" width="100%" alt="Current focus" />
 
-MLOps and cloud deployment · LangGraph and RAG · Python and data structures
+<img src="assets/focus.svg" width="100%" alt="MLOps, cloud deployment, LangGraph, RAG, Python and algorithms." />
 
 <img src="assets/h-4.svg" width="100%" alt="Featured projects" />
 
 <div align="center">
-<a href="https://github.com/saurav3k2/yt-comment-sentiment-analysis"><img src="assets/project-1.svg" width="48%" alt="YouTube Sentiment Analysis" /></a>
-<a href="https://github.com/saurav3k2/Swiggy-Delivery-Time-Prediction"><img src="assets/project-2.svg" width="48%" alt="Swiggy Delivery Prediction" /></a>
-<a href="https://github.com/saurav3k2/spotify-hybrid-recommender-system"><img src="assets/project-3.svg" width="48%" alt="Spotify Hybrid Recommender" /></a>
-<a href="https://github.com/saurav3k2/Chatbot-using-langgraph"><img src="assets/project-4.svg" width="48%" alt="LangGraph Chatbot" /></a>
-<a href="https://github.com/saurav3k2/networksecurity"><img src="assets/project-5.svg" width="48%" alt="Network Security" /></a>
-<a href="https://github.com/saurav3k2/Insurance-premium-prediction-fastapi"><img src="assets/project-6.svg" width="48%" alt="Insurance Premium Prediction" /></a>
+<a href="https://github.com/saurav3k2/yt-comment-sentiment-analysis"><img src="assets/project-1.svg" width="32%" alt="YouTube Sentiment Analysis" /></a>
+<a href="https://github.com/saurav3k2/Swiggy-Delivery-Time-Prediction"><img src="assets/project-2.svg" width="32%" alt="Swiggy Delivery Prediction" /></a>
+<a href="https://github.com/saurav3k2/spotify-hybrid-recommender-system"><img src="assets/project-3.svg" width="32%" alt="Spotify Hybrid Recommender" /></a>
+<a href="https://github.com/saurav3k2/Chatbot-using-langgraph"><img src="assets/project-4.svg" width="32%" alt="LangGraph Chatbot" /></a>
+<a href="https://github.com/saurav3k2/networksecurity"><img src="assets/project-5.svg" width="32%" alt="Network Security" /></a>
+<a href="https://github.com/saurav3k2/Insurance-premium-prediction-fastapi"><img src="assets/project-6.svg" width="32%" alt="Insurance Premium Prediction" /></a>
 </div>
 
 <img src="assets/h-5.svg" width="100%" alt="Engineering toolbox" />
 
-| Domain | Tools |
-| --- | --- |
-| Programming & data | Python, SQL, Pandas, NumPy |
-| Machine learning | scikit-learn, XGBoost, LightGBM, PyTorch |
-| NLP & GenAI | NLTK, LangChain, LangGraph, FAISS |
-| Serving & MLOps | FastAPI, Flask, Docker, MLflow, DVC |
-| Cloud & automation | AWS EC2, S3, ECR, Git, GitHub Actions |
+<img src="assets/stack.svg" width="100%" alt="Python, SQL, Pandas, NumPy, scikit-learn, PyTorch, LangGraph, Docker, AWS, MLflow and DVC." />
 
 <img src="assets/h-6.svg" width="100%" alt="Education" />
 
-**Indian Institute of Technology Patna** — B.S. Computer Science and Data Analytics (expected 2027)
+<img src="assets/education.svg" width="100%" alt="IIT Patna, B.S. Computer Science and Data Analytics, expected 2027." />
 
 <img src="assets/h-7.svg" width="100%" alt="GitHub activity" />
 
