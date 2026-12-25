@@ -15,9 +15,9 @@ while True:
     page += 1
 owned = [r for r in repos if not r["fork"]]
 metrics = [("Public repositories", len(repos)), ("Stars on original repos", sum(r["stargazers_count"] for r in owned)), ("Original repositories", len(owned))]
-parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150"><rect width="1000" height="150" rx="12" fill="#0b1628"/>']
+parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150"><rect width="1000" height="150" rx="12" fill="#171d2e"/>']
 for i, (label, value) in enumerate(metrics):
     x = 30 + i * 330
-    parts.append(f'<text x="{x}" y="45" font-family="Arial" font-size="18" fill="#94a3b8">{label}</text><text x="{x}" y="100" font-family="Arial" font-size="42" fill="#38bdf8">{value}</text>')
+    parts.append(f'<text x="{x}" y="45" font-family="Arial" font-size="18" fill="#b7bdd0">{label}</text><text x="{x}" y="100" font-family="Arial" font-size="42" fill="#a9b4f5">{value}</text>')
 parts.append("</svg>")
 Path("assets/generated/stats.svg").write_text("".join(parts), encoding="utf-8")
